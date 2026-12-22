@@ -20,7 +20,11 @@ the funniest excuse for leaving someone on read.
 - **Counted escalation:** 14 drafted replies shows the silence getting worse,
   not better, and "by reply 14" snaps the timeline shut.
 - **Punch last:** "needing a lawyer" reframes a tiny social delay as legal
-  panic, so the funniest word is the final one.
+  panic, so the funniest word is the final one. Head-to-head, sleep/wifi/
+  dead-phone excuses only explain a delay; this punch escalates the stakes
+  past the original text — the silence was not neglect, it was the sender
+  accidentally building a case against himself, reply by reply, until
+  legal counsel felt like the proportionate next step.
 - **No stock excuses:** no sleeping, no wifi, no em-dashes — just overthinking,
   which is what being left on read actually feels like from the inside.
 
