@@ -9,9 +9,9 @@ the funniest excuse for leaving someone on read.
 
 ## The entry
 
-> I left you on read because you sent 'we need to talk' at 2:07 PM, I drafted 14 replies, and by reply 14 I had talked myself into needing a lawyer.
+> I left you on read because you sent 'we need to talk' at 2:07 PM, I deleted 14 replies, and by reply 14 my lawyer had advised me to say nothing.
 
-146 characters, one sentence, one line.
+144 characters, one sentence, one line.
 
 ## Why it works
 
@@ -19,7 +19,7 @@ the funniest excuse for leaving someone on read.
 - **Quoted dialogue:** 'we need to talk' is the four-word text everyone fears.
 - **Counted escalation:** 14 drafted replies shows the silence getting worse,
   not better, and "by reply 14" snaps the timeline shut.
-- **Punch last:** "needing a lawyer" reframes a tiny social delay as legal
+- **Punch last:** "my lawyer had advised me to say nothing" reframes a tiny social delay as legal
   panic, so the funniest word is the final one. Head-to-head, sleep/wifi/
   dead-phone excuses only explain a delay; this punch escalates the stakes
   past the original text — the silence was not neglect, it was the sender

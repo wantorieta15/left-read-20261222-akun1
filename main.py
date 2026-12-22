@@ -4,10 +4,10 @@
 Winner formula applied here:
 - An exact clock time (2:07 PM) makes the scene feel witnessed, not invented.
 - Quoted dialogue ('we need to talk') gives the reader a voice to hear.
-- A counted escalation (14 drafted replies, then reply 14) turns silence
+- A counted escalation (14 deleted replies, then reply 14) turns silence
   into a visible, worsening process instead of a flat excuse.
-- The final punch word lands last: needing a lawyer reframes a small
-  social delay as legal panic, so the sentence ends on its funniest beat.
+- The final punch closes the loop: the lawyer advises saying nothing,
+  so professional counsel itself becomes the reason for the silence.
 - Zero em-dashes and no stock sleep/wifi excuses; the comedy comes from
   overthinking, which is exactly what being left on read feels like.
 
@@ -19,8 +19,8 @@ import os
 
 ENTRY = (
     "I left you on read because you sent 'we need to talk' at 2:07 PM, "
-    "I drafted 14 replies, and by reply 14 I had talked myself into "
-    "needing a lawyer."
+    "I deleted 14 replies, and by reply 14 my lawyer had advised me "
+    "to say nothing."
 )
 
 
